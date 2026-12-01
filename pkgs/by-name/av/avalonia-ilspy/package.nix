@@ -128,7 +128,6 @@ buildDotnetModule rec {
     ];
     maintainers = with lib.maintainers; [
       AngryAnt
-      emilytrau
     ];
     mainProgram = "ILSpy";
   };

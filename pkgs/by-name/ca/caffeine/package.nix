@@ -55,7 +55,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Don't let your Mac fall asleep";
     homepage = "https://intelliscapesolutions.com/apps/caffeine";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = [
       "aarch64-darwin"
     ];

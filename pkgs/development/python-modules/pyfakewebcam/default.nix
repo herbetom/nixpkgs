@@ -29,7 +29,7 @@ buildPythonPackage rec {
     description = "Library for writing RGB frames to a fake webcam device on Linux";
     homepage = "https://github.com/jremmons/pyfakewebcam";
     license = lib.licenses.lgpl3Only;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.linux;
   };
 }

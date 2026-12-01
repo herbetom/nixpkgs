@@ -48,7 +48,7 @@ stdenv.mkDerivation (finalAttrs: {
       url = "https://www.unix-ag.uni-kl.de/~conrad/krypto/pkcrack/pkcrack-readme.html";
       free = false;
     };
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.all;
     mainProgram = "pkcrack";
   };

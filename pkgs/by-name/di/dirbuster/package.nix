@@ -66,7 +66,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://wiki.owasp.org/index.php/Category:OWASP_DirBuster_Project";
     license = lib.licenses.lgpl21Only;
     mainProgram = "dirbuster";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.all;
     sourceProvenance = with lib.sourceTypes; [ binaryBytecode ];
   };

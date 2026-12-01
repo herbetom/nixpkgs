@@ -337,7 +337,6 @@ stdenv.mkDerivation (finalAttrs: {
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
       _4evy
-      emilytrau
       kinnrai
     ];
     platforms = lib.platforms.darwin;

@@ -34,6 +34,6 @@ buildGoModule (finalAttrs: {
     homepage = "https://pingme.lmno.pk";
     license = lib.licenses.mit;
     mainProgram = "pingme";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 })

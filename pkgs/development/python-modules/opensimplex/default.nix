@@ -39,6 +39,6 @@ buildPythonPackage (finalAttrs: {
     '';
     homepage = "https://github.com/lmas/opensimplex";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 })

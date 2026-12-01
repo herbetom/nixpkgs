@@ -62,7 +62,6 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://www.wechall.net/forum/show/thread/527/Stegsolve_1.3/";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
-      emilytrau
       fee1-dead
     ];
     platforms = lib.platforms.all;

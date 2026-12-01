@@ -41,7 +41,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Username Enumeration through Apache UserDir";
     homepage = "https://labs.portcullis.co.uk/downloads/";
     license = lib.licenses.gpl2Plus;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     mainProgram = "apache-users";
   };
 })

@@ -136,7 +136,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Graphical cyber attack management tool for Metasploit";
     homepage = "https://github.com/r00t0v3rr1d3/armitage";
     license = lib.licenses.bsd3;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
     mainProgram = "armitage";
   };

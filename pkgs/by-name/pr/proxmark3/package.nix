@@ -96,7 +96,6 @@ stdenv.mkDerivation (finalAttrs: {
     license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [
       nyanotech
-      emilytrau
     ];
     platforms = lib.platforms.unix;
     mainProgram = "pm3";

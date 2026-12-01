@@ -39,7 +39,6 @@ stdenv.mkDerivation (finalAttrs: {
     mainProgram = "mkalias";
     maintainers = with lib.maintainers; [
       zane
-      emilytrau
     ];
     platforms = lib.platforms.darwin;
   };

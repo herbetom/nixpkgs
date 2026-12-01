@@ -45,7 +45,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "ACS script compiler for use with ZDoom and Hexen";
     homepage = "https://zdoom.org/wiki/ACC";
     license = lib.licenses.activision;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.all;
     mainProgram = "acc";
   };

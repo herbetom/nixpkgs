@@ -74,7 +74,7 @@ buildDotnetModule rec {
     description = "Open Source Network Forensic Analysis Tool (NFAT)";
     homepage = "https://www.netresec.com/?page=NetworkMiner";
     license = lib.licenses.gpl2Only;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.linux;
     mainProgram = "NetworkMiner";
   };

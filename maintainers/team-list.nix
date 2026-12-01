@@ -521,7 +521,6 @@ with lib.maintainers;
     members = [
       alejandrosame
       aleksi
-      emilytrau
       ericson2314
       jk
       pyrox0

@@ -45,7 +45,7 @@ stdenv.mkDerivation {
       mit
       wtfpl
     ];
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.all;
   };
 }

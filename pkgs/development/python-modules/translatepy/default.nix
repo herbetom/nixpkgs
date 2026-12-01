@@ -46,6 +46,6 @@ buildPythonPackage (finalAttrs: {
     mainProgram = "translatepy";
     homepage = "https://github.com/Animenosekai/translate";
     license = lib.licenses.agpl3Only;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 })

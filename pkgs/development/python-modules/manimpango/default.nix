@@ -53,7 +53,6 @@ buildPythonPackage rec {
     changelog = "https://github.com/ManimCommunity/ManimPango/releases/tag/v${version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
-      emilytrau
       haansn08
     ];
   };

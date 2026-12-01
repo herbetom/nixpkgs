@@ -43,7 +43,6 @@ buildGoModule (finalAttrs: {
     mainProgram = "gowall";
     maintainers = with lib.maintainers; [
       crem
-      emilytrau
       FKouhai
     ];
   };

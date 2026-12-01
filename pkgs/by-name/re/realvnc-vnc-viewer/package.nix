@@ -18,7 +18,6 @@ let
       free = false;
     };
     maintainers = with lib.maintainers; [
-      emilytrau
       onedragon
     ];
     platforms = [ "x86_64-linux" ] ++ lib.platforms.darwin;

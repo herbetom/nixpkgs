@@ -26,7 +26,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Create cabinet (.cab) archives";
     homepage = "https://salsa.debian.org/debian/lcab";
     license = lib.licenses.gpl2Only;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
     mainProgram = "lcab";
   };

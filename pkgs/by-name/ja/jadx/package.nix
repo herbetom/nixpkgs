@@ -112,7 +112,6 @@ stdenv.mkDerivation (finalAttrs: {
     platforms = lib.platforms.unix;
     mainProgram = "jadx-gui";
     maintainers = with lib.maintainers; [
-      emilytrau
       Misaka13514
     ];
   };

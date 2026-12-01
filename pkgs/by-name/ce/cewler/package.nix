@@ -41,6 +41,6 @@ python3.pkgs.buildPythonApplication rec {
     mainProgram = "cewler";
     homepage = "https://github.com/roys/cewler";
     license = lib.licenses.cc-by-nc-40;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 }

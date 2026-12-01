@@ -27,6 +27,6 @@ buildGoModule {
     '';
     homepage = "https://github.com/ferdinandyb/caeml";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 }

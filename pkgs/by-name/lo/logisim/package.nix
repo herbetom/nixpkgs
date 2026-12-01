@@ -60,7 +60,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "http://www.cburch.com/logisim/";
     description = "Educational tool for designing and simulating digital logic circuits";
     mainProgram = "logisim";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     sourceProvenance = with lib.sourceTypes; [ binaryBytecode ];
     license = lib.licenses.gpl2Only;
     platforms = lib.platforms.unix;

@@ -39,7 +39,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://code.google.com/p/davtest/";
     mainProgram = "davtest.pl";
     license = lib.licenses.gpl3Only;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
   };
 })

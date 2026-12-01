@@ -80,9 +80,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://www.maltego.com";
     description = "Open source intelligence and forensics application, enabling to easily gather information about DNS, domains, IP addresses, websites, persons, and so on";
     mainProgram = "maltego";
-    maintainers = with lib.maintainers; [
-      emilytrau
-    ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
     sourceProvenance = with lib.sourceTypes; [ binaryBytecode ];
     license = lib.licenses.unfree;

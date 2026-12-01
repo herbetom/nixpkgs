@@ -72,7 +72,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://courses.missouristate.edu/KenVollmar/MARS/";
     sourceProvenance = with lib.sourceTypes; [ binaryBytecode ];
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.all;
   };
 })

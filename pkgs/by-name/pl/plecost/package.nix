@@ -40,6 +40,6 @@ python3Packages.buildPythonApplication {
     mainProgram = "plecost";
     homepage = "https://github.com/Plecost/plecost";
     license = lib.licenses.bsd3;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 }

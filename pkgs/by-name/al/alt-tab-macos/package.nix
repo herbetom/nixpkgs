@@ -384,7 +384,6 @@ stdenv.mkDerivation (finalAttrs: {
     maintainers = with lib.maintainers; [
       _4evy
       eclairevoyant
-      emilytrau
       Br1ght0ne
     ];
     platforms = lib.platforms.darwin;

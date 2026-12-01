@@ -241,7 +241,6 @@ stdenv.mkDerivation (finalAttrs: {
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
       dguenther
-      emilytrau
     ];
     platforms = [
       "x86_64-linux"

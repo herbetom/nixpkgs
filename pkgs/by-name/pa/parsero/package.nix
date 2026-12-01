@@ -35,7 +35,6 @@ python3Packages.buildPythonApplication {
     homepage = "https://github.com/behindthefirewalls/Parsero";
     license = lib.licenses.gpl2Only;
     maintainers = with lib.maintainers; [
-      emilytrau
       fab
     ];
     mainProgram = "parsero";

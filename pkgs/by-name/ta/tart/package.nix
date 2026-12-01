@@ -50,7 +50,6 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     homepage = "https://tart.run";
     license = lib.licenses.fsl11Asl20;
     maintainers = with lib.maintainers; [
-      emilytrau
       aduh95
     ];
     mainProgram = "tart";

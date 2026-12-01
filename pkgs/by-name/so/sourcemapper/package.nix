@@ -23,7 +23,6 @@ buildGoModule {
     license = lib.licenses.bsd3;
     mainProgram = "sourcemapper";
     maintainers = with lib.maintainers; [
-      emilytrau
       crem
     ];
   };

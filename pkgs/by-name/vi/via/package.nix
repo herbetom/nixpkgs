@@ -34,7 +34,7 @@ appimageTools.wrapType2 (finalAttrs: {
     homepage = "https://caniusevia.com/";
     # Upstream claims to be GPL-3 but doesn't release source code
     license = lib.licenses.unfreeRedistributable;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = [ "x86_64-linux" ];
     mainProgram = "via";
   };

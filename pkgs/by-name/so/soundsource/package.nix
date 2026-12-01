@@ -31,7 +31,6 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     homepage = "https://rogueamoeba.com/soundsource";
     license = lib.licenses.unfree;
     maintainers = with lib.maintainers; [
-      emilytrau
       _4evy
       dfjay
     ];

@@ -48,7 +48,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/pgarba/SiMBA-";
     license = lib.licenses.gpl3Only;
     mainProgram = "SiMBA++";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
   };
 })

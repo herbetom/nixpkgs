@@ -47,6 +47,6 @@ buildPythonPackage rec {
     homepage = "https://github.com/mosquito/aiormq";
     changelog = "https://github.com/mosquito/aiormq/releases/tag/${version}";
     license = lib.licenses.asl20;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 }

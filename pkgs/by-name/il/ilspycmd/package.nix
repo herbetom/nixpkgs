@@ -102,7 +102,6 @@ buildDotnetModule.override
         binaryBytecode
       ];
       maintainers = with lib.maintainers; [
-        emilytrau
         tbaldwin
       ];
     };

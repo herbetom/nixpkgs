@@ -37,7 +37,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Network Benchmarking Utility";
     homepage = "https://github.com/Mellanox/sockperf";
     license = lib.licenses.bsd3;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.all;
     mainProgram = "sockperf";
   };

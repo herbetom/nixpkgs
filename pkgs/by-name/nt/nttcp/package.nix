@@ -27,7 +27,7 @@ stdenv.mkDerivation rec {
   meta = {
     description = "New test TCP program";
     license = lib.licenses.unfree;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.all;
   };
 }

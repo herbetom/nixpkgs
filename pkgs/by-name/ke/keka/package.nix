@@ -32,7 +32,6 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     license = lib.licenses.unfree;
     sourceProvenance = with lib.sourceTypes; [ binaryNativeCode ];
     maintainers = with lib.maintainers; [
-      emilytrau
       kinnrai
     ];
     platforms = lib.platforms.darwin;

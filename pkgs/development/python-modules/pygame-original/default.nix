@@ -143,7 +143,7 @@ buildPythonPackage (finalAttrs: {
     homepage = "https://github.com/pygame/pygame";
     changelog = "https://github.com/pygame/pygame/releases/tag/${finalAttrs.src.tag}";
     license = lib.licenses.lgpl21Plus;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
     # https://github.com/pygame/pygame/issues/4706
     broken = pythonAtLeast "3.14";

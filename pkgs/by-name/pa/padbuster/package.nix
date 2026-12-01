@@ -38,7 +38,7 @@ stdenv.mkDerivation {
     description = "Automated script for performing Padding Oracle attacks";
     homepage = "https://www.gdssecurity.com/l/t.php";
     mainProgram = "padBuster.pl";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     license = lib.licenses.asl20;
     platforms = lib.platforms.all;
   };

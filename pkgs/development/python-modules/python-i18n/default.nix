@@ -35,6 +35,6 @@ buildPythonPackage rec {
     description = "Easy to use i18n library";
     homepage = "https://github.com/danhper/python-i18n";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 }

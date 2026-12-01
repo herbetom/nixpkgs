@@ -23,7 +23,7 @@ stdenv.mkDerivation {
     description = "BitTorrent DHT library";
     homepage = "https://github.com/transmission/dht";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
   };
 }

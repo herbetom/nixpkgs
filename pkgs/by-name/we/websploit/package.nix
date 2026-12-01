@@ -37,7 +37,7 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
     homepage = "https://github.com/f4rih/websploit";
     changelog = "https://github.com/f4rih/websploit/releases/tag/${finalAttrs.version}";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     mainProgram = "websploit";
   };
 })

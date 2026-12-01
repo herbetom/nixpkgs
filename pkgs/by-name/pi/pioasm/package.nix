@@ -37,7 +37,6 @@ stdenv.mkDerivation (finalAttrs: {
     changelog = "https://github.com/raspberrypi/pico-sdk/releases/tag/${finalAttrs.version}";
     license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [
-      emilytrau
       nulleric
     ];
     platforms = lib.platforms.unix;

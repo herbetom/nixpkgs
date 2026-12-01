@@ -42,7 +42,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/philsmd/7z2hashcat";
     license = lib.licenses.publicDomain;
     mainProgram = "7z2hashcat";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
   };
 })

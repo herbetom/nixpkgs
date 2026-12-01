@@ -42,7 +42,7 @@ stdenv.mkDerivation {
     description = "Joomla Vulnerability Scanner";
     homepage = "https://wiki.owasp.org/index.php/Category:OWASP_Joomla_Vulnerability_Scanner_Project";
     mainProgram = "joomscan.pl";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     license = lib.licenses.gpl3Only;
     platforms = lib.platforms.all;
   };

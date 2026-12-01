@@ -105,7 +105,6 @@ buildPythonPackage (finalAttrs: {
     homepage = "https://github.com/MyreMylar/pygame_gui";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
-      emilytrau
       pbsds
     ];
   };

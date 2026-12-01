@@ -43,6 +43,6 @@ buildPythonPackage rec {
     mainProgram = "luddite";
     homepage = "https://github.com/jumptrading/luddite";
     license = lib.licenses.asl20;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 }

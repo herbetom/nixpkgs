@@ -61,7 +61,7 @@ stdenv.mkDerivation {
       editor and compiler to write your own unit AI in a simplified version of C.
     '';
     homepage = "https://linleyh.itch.io/liberation-circuit";
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     license = lib.licenses.gpl3Only;
     platforms = lib.platforms.linux;
   };

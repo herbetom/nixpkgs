@@ -31,7 +31,7 @@ stdenv.mkDerivation {
     mainProgram = "ucat";
     homepage = "https://github.com/transmission/libutp";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.unix;
   };
 }

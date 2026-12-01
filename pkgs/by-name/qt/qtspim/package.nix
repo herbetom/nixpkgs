@@ -63,7 +63,7 @@ stdenv.mkDerivation {
     mainProgram = "qtspim";
     homepage = "https://spimsimulator.sourceforge.net/";
     license = lib.licenses.bsdOriginal;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = lib.platforms.linux;
   };
 }

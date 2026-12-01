@@ -47,6 +47,6 @@ buildPythonPackage (finalAttrs: {
     homepage = "https://github.com/mosquito/aio-pika";
     changelog = "https://github.com/mosquito/aio-pika/blob/${finalAttrs.src.tag}/CHANGELOG.md";
     license = lib.licenses.asl20;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
   };
 })

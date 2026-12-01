@@ -39,7 +39,6 @@ stdenvNoLibc.mkDerivation (finalAttrs: {
     platforms = [ "avr-none" ];
     maintainers = with lib.maintainers; [
       mguentner
-      emilytrau
     ];
   };
 })

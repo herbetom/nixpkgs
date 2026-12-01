@@ -63,7 +63,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Command line client for IBM Cloud";
     homepage = "https://cloud.ibm.com/docs/cli";
     license = lib.licenses.asl20;
-    maintainers = with lib.maintainers; [ emilytrau ];
+    maintainers = [ ];
     platforms = [
       "x86_64-linux"
       "aarch64-linux"
