@@ -13,7 +13,7 @@
     {
       virtualisation.tpm.enable = true;
       environment.systemPackages = with pkgs; [
-        age
+        age_1_3
         age-plugin-tpm
       ];
     };

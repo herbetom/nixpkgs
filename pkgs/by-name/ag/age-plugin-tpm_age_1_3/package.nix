@@ -5,7 +5,7 @@
   fetchFromGitHub,
   nixosTests,
   openssl,
-  age,
+  age_1_3,
   versionCheckHook,
 }:
 
@@ -25,7 +25,7 @@ buildGoModule (finalAttrs: {
   vendorHash = "sha256-CbgDGyVQ9MTYCe56M1VzMnap5P6Y9p4jnK8tyr3zh20=";
 
   nativeCheckInputs = [
-    age
+    age_1_3
   ];
   nativeInstallCheckInputs = [ versionCheckHook ];
   doInstallCheck = true;

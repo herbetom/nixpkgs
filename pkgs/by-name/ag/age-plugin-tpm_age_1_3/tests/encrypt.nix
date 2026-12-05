@@ -1,12 +1,12 @@
 {
   runCommand,
-  age,
+  age_1_3,
   age-plugin-tpm,
 }:
 runCommand "age-plugin-tpm-encrypt"
   {
     nativeBuildInputs = [
-      age
+      age_1_3
       age-plugin-tpm
     ];
     # example pubkey from Foxboron/age-plugin-tpm README
