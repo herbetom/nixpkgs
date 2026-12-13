@@ -39,6 +39,7 @@ let
   version = "161.0.1-1";
 in
 
+# nixpkgs-update: no auto update
 stdenv.mkDerivation {
   inherit pname version;
 
